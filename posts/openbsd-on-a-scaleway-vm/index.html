@@ -32,8 +32,8 @@ Model: DEV1-S
 OS: Debian 12
 Disk size: 10GB
 
-Don&rsquo;t forget to add your public ssh key to be able to access to the VM via ssh.
-Now, your VM is up and running! Cool we can eraze it ;)
+Be sure to remember to add your public ssh key to be able to access to the VM via ssh.
+Now, your VM is up and running! Cool, now we can erase it ;)
 Switch off the VM, go to &ldquo;Advanced settings&rdquo; and select &ldquo;Use rescue image&rdquo; and save." />
   <meta name="author" content="Guillaume Dualé" /><link rel="preload stylesheet" as="style" href="https://gduale.com/main.min.css" />
 
@@ -87,22 +87,22 @@ Switch off the VM, go to &ldquo;Advanced settings&rdquo; and select &ldquo;Use r
     href="https://gduale.com/apple-touch-icon.png"
   />
 
-  <meta name="generator" content="Hugo 0.145.0">
+  <meta name="generator" content="Hugo 0.154.5">
   <meta itemprop="name" content="OpenBSD on a Scaleway VM">
   <meta itemprop="description" content="In this article, we will see how to install OpenBSD on a Scaleway VM.
 First, create an instance (a VM) like usual. You can choose for example:
-Model: DEV1-S OS: Debian 12 Disk size: 10GB Don’t forget to add your public ssh key to be able to access to the VM via ssh.
-Now, your VM is up and running! Cool we can eraze it ;)
+Model: DEV1-S OS: Debian 12 Disk size: 10GB Be sure to remember to add your public ssh key to be able to access to the VM via ssh.
+Now, your VM is up and running! Cool, now we can erase it ;)
 Switch off the VM, go to “Advanced settings” and select “Use rescue image” and save.">
   <meta itemprop="datePublished" content="2024-04-26T23:05:03+02:00">
   <meta itemprop="dateModified" content="2024-04-26T23:05:03+02:00">
-  <meta itemprop="wordCount" content="1662"><meta property="og:url" content="https://gduale.com/posts/openbsd-on-a-scaleway-vm/">
+  <meta itemprop="wordCount" content="1675"><meta property="og:url" content="https://gduale.com/posts/openbsd-on-a-scaleway-vm/">
   <meta property="og:site_name" content="gduale&#39;s blog">
   <meta property="og:title" content="OpenBSD on a Scaleway VM">
   <meta property="og:description" content="In this article, we will see how to install OpenBSD on a Scaleway VM.
 First, create an instance (a VM) like usual. You can choose for example:
-Model: DEV1-S OS: Debian 12 Disk size: 10GB Don’t forget to add your public ssh key to be able to access to the VM via ssh.
-Now, your VM is up and running! Cool we can eraze it ;)
+Model: DEV1-S OS: Debian 12 Disk size: 10GB Be sure to remember to add your public ssh key to be able to access to the VM via ssh.
+Now, your VM is up and running! Cool, now we can erase it ;)
 Switch off the VM, go to “Advanced settings” and select “Use rescue image” and save.">
   <meta property="og:locale" content="en_us">
   <meta property="og:type" content="article">
@@ -114,8 +114,8 @@ Switch off the VM, go to “Advanced settings” and select “Use rescue image�
   <meta name="twitter:title" content="OpenBSD on a Scaleway VM">
   <meta name="twitter:description" content="In this article, we will see how to install OpenBSD on a Scaleway VM.
 First, create an instance (a VM) like usual. You can choose for example:
-Model: DEV1-S OS: Debian 12 Disk size: 10GB Don’t forget to add your public ssh key to be able to access to the VM via ssh.
-Now, your VM is up and running! Cool we can eraze it ;)
+Model: DEV1-S OS: Debian 12 Disk size: 10GB Be sure to remember to add your public ssh key to be able to access to the VM via ssh.
+Now, your VM is up and running! Cool, now we can erase it ;)
 Switch off the VM, go to “Advanced settings” and select “Use rescue image” and save.">
 
   <link rel="canonical" href="https://gduale.com/posts/openbsd-on-a-scaleway-vm/" />
@@ -236,26 +236,26 @@ Switch off the VM, go to “Advanced settings” and select “Use rescue image�
 <li>OS: Debian 12</li>
 <li>Disk size: 10GB</li>
 </ul>
-<p>Don&rsquo;t forget to add your public ssh key to be able to access to the VM via ssh.</p>
-<p>Now, your VM is up and running! Cool we can eraze it ;)</p>
+<p>Be sure to remember to add your public ssh key to be able to access to the VM via ssh.</p>
+<p>Now, your VM is up and running! Cool, now we can erase it ;)</p>
 <p>Switch off the VM, go to &ldquo;Advanced settings&rdquo; and select &ldquo;Use rescue image&rdquo; and save.</p>
-<p>Now, switch on your VM and wait 1 or 2 minutes. After that, you will be able to ssh to your VM.</p>
+<p>Now, switch on your VM and wait 1 or 2 minutes. After that, you will be able to connect to your VM with ssh.</p>
 <p>The VM is booted with a &ldquo;Live Ubuntu&rdquo; OS, usually used to debug serious problems.</p>
-<p>We can use it to write on the disk the minimal OpenBSD installer.</p>
-<p>When you have a root shell on the VM, you can do this with two commands:</p>
+<p>We can use it to write on the disk the minimal OpenBSD installer on the disk.</p>
+<p>When you have a root shell on the VM, you can execute the following two commands:</p>
 <pre tabindex="0"><code>wget https://ftp.openbsd.org/pub/OpenBSD/7.5/amd64/miniroot75.img
 dd if=miniroot75.img of=/dev/sda;sync
 </code></pre><p>Switch off the VM, go to &ldquo;Advanced settings&rdquo; and select &ldquo;Use local boot&rdquo; and save.</p>
 <p>Reboot the VM from the Scaleway web interface and start the VM console.
 You will see the OpenBSD installer prompt &ldquo;boot&gt;&rdquo;.</p>
-<p>Before the installer boot automatically, write after the &ldquo;boot&gt;&rdquo;, this:</p>
+<p>Before the installer can boot automatically, you need to write the following after the &ldquo;boot&gt;&rdquo;:</p>
 <pre tabindex="0"><code>set tty com0
 </code></pre><p>Then, hit enter twice.</p>
 <p>You should see the OpenBSD installer starting!</p>
 <p>Now, you can follow the <a href="https://www.openbsd.org/faq/faq4.html">official documentation</a> to install OpenBSD.</p>
-<p>Some importants details are about the disk and the console.</p>
-<p>You should configure the disk with the option &ldquo;G&rdquo; to use the whole disk in the GPT mode.
-And answer &ldquo;yes&rdquo; for the next question:</p>
+<p>Some important details are related to the disk and the console.</p>
+<p>You should configure the disk with option &ldquo;G&rdquo; to use the whole disk in the GPT mode.
+Then answer &ldquo;yes&rdquo; for the next question:</p>
 <pre tabindex="0"><code>An EFI/GPT disk may not boot. Proceed? [no] yes
 </code></pre><p>Illustration:</p>
 <p><img src="/openbsd-scaleway-disk.png" alt="Screenshot representing the disks operations" title="Disks operations"></p>
@@ -263,7 +263,7 @@ And answer &ldquo;yes&rdquo; for the next question:</p>
 <pre tabindex="0"><code>Change the default console to com0? [yes]
 </code></pre><p>Also, let&rsquo;s keep the default speed to 9600:</p>
 <pre tabindex="0"><code>Which speed should com0 use? (or &#39;done&#39;) [9600]
-</code></pre><p>Then you can continue the installation like usual.</p>
+</code></pre><p>Then you can continue the installation as normal.</p>
 <p>At the end, select &ldquo;reboot&rdquo; (the default choice) and hit enter.</p>
 <p>Congratulation, you have completed the installation of OpenBSD on a Scaleway VM!</p>
 <p>After 2 minutes, will you be able to ssh to the VM from your computer.</p>
@@ -464,7 +464,7 @@ Exit to (S)hell, (H)alt or (R)eboot? [reboot]
   </article></main><footer
   class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">&copy;2025<a class="link" href="https://gduale.com/">gduale&#39;s blog</a></div>
+  <div class="mr-auto">&copy;2026<a class="link" href="https://gduale.com/">gduale&#39;s blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
     >powered by hugo️️</a
   >️
