@@ -6,8 +6,15 @@
     <description>Recent content in Posts on gduale&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 26 Mar 2025 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 22 Jan 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://gduale.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mon futur livre: Programmation en assembleur x86_64 sous Linux</title>
+      <link>https://gduale.com/posts/livre-assembleur-linux/</link>
+      <pubDate>Thu, 22 Jan 2026 09:00:00 +0100</pubDate>
+      <guid>https://gduale.com/posts/livre-assembleur-linux/</guid>
+      <description>&lt;p&gt;Un article en français cette fois, car je vais vous parler d&amp;rsquo;un sujet qui est dans cette langue.&lt;/p&gt;&#xA;&lt;p&gt;Je suis en train, depuis quelques mois, d&amp;rsquo;écrire un livre sur la programmation en assembleur sous Linux.&lt;/p&gt;&#xA;&lt;p&gt;Ce livre traite de l&amp;rsquo;architecture x86_64, oui les &amp;ldquo;PC classiques&amp;rdquo; ou serveurs modernes.&lt;/p&gt;&#xA;&lt;p&gt;Bien qu&amp;rsquo;en effet, nous pouvons voir de plus en plus de serveurs (ou laptop) avec des processeurs ARM. Mais je ne connais pas très bien cette architecture, j&amp;rsquo;ai donc préféré rester sur ma favorite. 🖤&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SQLScope a dashboard for SQL databases</title>
       <link>https://gduale.com/posts/sqlscope-a-dashboard-for-sql-databases/</link>
