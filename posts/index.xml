@@ -6,8 +6,15 @@
     <description>Recent content in Posts on gduale&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 22 Jan 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 26 Feb 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://gduale.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité</title>
+      <link>https://gduale.com/posts/dwm/</link>
+      <pubDate>Thu, 26 Feb 2026 09:00:00 +0100</pubDate>
+      <guid>https://gduale.com/posts/dwm/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;&#xA;&lt;p&gt;Le projet &amp;ldquo;&lt;a href=&#34;http://suckless.org&#34;&gt;suckless&lt;/a&gt;&amp;rdquo; propose beaucoup d&amp;rsquo;outils, avec pour but affiché «la simplicité, la clarté et la frugalité».&#xA;Parmi les outils disponibles, nous trouvons &amp;ldquo;dwm&amp;rdquo; qui est un gestionnaire de fenêtre en mode &amp;ldquo;tile&amp;rdquo;. A la différence d&amp;rsquo;un gestionnaire de bureau (un environnement graphique auquel vous être probablement habitué, Gnome, KDE), il n&amp;rsquo;y a pas de bureau ici, pas d&amp;rsquo;icône superflues, pas de gaspillage d&amp;rsquo;espace d&amp;rsquo;écran.&#xA;Le but étant juste de gérer des fenêtres et de pouvoir faire tout cela au clavier.&#xA;Bien entendu, la souris est présente et est utilisable, mais elle n&amp;rsquo;est pas indispensable. Vous en aurez besoin pour, par exemple, surfer sur Internet dans votre navigateur, mais pour ce qui est de la gestion de fenêtre, vous pouvez l&amp;rsquo;oublier. Cela aura deux principaux avantages, gagner du temps et éviter un peu les TMS dues aux fréquents aller-retours entre le clavier et la souris.&#xA;Vous pouvez retrouver dwm sur le &lt;a href=&#34;http://dwm.suckless.org&#34;&gt;site officiel&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mon futur livre: Programmation en assembleur x86_64 sous Linux</title>
       <link>https://gduale.com/posts/livre-assembleur-linux/</link>

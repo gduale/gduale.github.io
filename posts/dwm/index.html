@@ -1,0 +1,432 @@
+<!doctype html>
+
+
+
+
+
+
+
+<html
+  class="not-ready lg:text-base"
+  style="--bg:#fff"
+  lang="en-us"
+  dir="ltr"
+><head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, shrink-to-fit=no"
+  />
+
+  
+  <title>dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité-gduale&#39;s blog</title>
+
+  
+  <meta name="theme-color" />
+
+  <meta name="description" content="Introduction
+Le projet &ldquo;suckless&rdquo; propose beaucoup d&rsquo;outils, avec pour but affiché «la simplicité, la clarté et la frugalité».
+Parmi les outils disponibles, nous trouvons &ldquo;dwm&rdquo; qui est un gestionnaire de fenêtre en mode &ldquo;tile&rdquo;. A la différence d&rsquo;un gestionnaire de bureau (un environnement graphique auquel vous être probablement habitué, Gnome, KDE), il n&rsquo;y a pas de bureau ici, pas d&rsquo;icône superflues, pas de gaspillage d&rsquo;espace d&rsquo;écran.
+Le but étant juste de gérer des fenêtres et de pouvoir faire tout cela au clavier.
+Bien entendu, la souris est présente et est utilisable, mais elle n&rsquo;est pas indispensable. Vous en aurez besoin pour, par exemple, surfer sur Internet dans votre navigateur, mais pour ce qui est de la gestion de fenêtre, vous pouvez l&rsquo;oublier. Cela aura deux principaux avantages, gagner du temps et éviter un peu les TMS dues aux fréquents aller-retours entre le clavier et la souris.
+Vous pouvez retrouver dwm sur le site officiel." />
+  <meta name="author" content="Guillaume Dualé" /><link rel="preload stylesheet" as="style" href="https://gduale.com/main.min.css" />
+
+  
+  <link rel="preload" as="image" href="https://gduale.com/theme.svg" />
+
+  
+
+  <link rel="preload" as="image" href="https://gduale.com/twitter.svg" /><link rel="preload" as="image" href="https://gduale.com/github.svg" /><link rel="preload" as="image" href="https://gduale.com/linkedin.svg" /><link rel="preload" as="image" href="https://gduale.com/rss.svg" />
+
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
+  integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
+  crossorigin="anonymous"
+/>
+<script
+  defer
+  src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.js"
+  integrity="sha384-G0zcxDFp5LWZtDuRMnBkk3EphCK1lhEf4UEyEM693ka574TZGwo4IWwS6QLzM/2t"
+  crossorigin="anonymous"
+></script>
+<script
+  defer
+  src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
+  integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+  crossorigin="anonymous"
+></script><script>
+  document.addEventListener('DOMContentLoaded', () =>
+    renderMathInElement(document.body, {
+      
+      
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+      ],
+      
+      throwOnError: false,
+    }),
+  );
+</script>
+
+
+  
+  <link
+    rel="icon"
+    href="https://gduale.com/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="https://gduale.com/apple-touch-icon.png"
+  />
+
+  <meta name="generator" content="Hugo 0.154.5">
+  <meta itemprop="name" content="dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité">
+  <meta itemprop="description" content="Introduction Le projet “suckless” propose beaucoup d’outils, avec pour but affiché «la simplicité, la clarté et la frugalité». Parmi les outils disponibles, nous trouvons “dwm” qui est un gestionnaire de fenêtre en mode “tile”. A la différence d’un gestionnaire de bureau (un environnement graphique auquel vous être probablement habitué, Gnome, KDE), il n’y a pas de bureau ici, pas d’icône superflues, pas de gaspillage d’espace d’écran. Le but étant juste de gérer des fenêtres et de pouvoir faire tout cela au clavier. Bien entendu, la souris est présente et est utilisable, mais elle n’est pas indispensable. Vous en aurez besoin pour, par exemple, surfer sur Internet dans votre navigateur, mais pour ce qui est de la gestion de fenêtre, vous pouvez l’oublier. Cela aura deux principaux avantages, gagner du temps et éviter un peu les TMS dues aux fréquents aller-retours entre le clavier et la souris. Vous pouvez retrouver dwm sur le site officiel.">
+  <meta itemprop="datePublished" content="2026-02-26T09:00:00+01:00">
+  <meta itemprop="dateModified" content="2026-02-26T09:00:00+01:00">
+  <meta itemprop="wordCount" content="2888"><meta property="og:url" content="https://gduale.com/posts/dwm/">
+  <meta property="og:site_name" content="gduale&#39;s blog">
+  <meta property="og:title" content="dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité">
+  <meta property="og:description" content="Introduction Le projet “suckless” propose beaucoup d’outils, avec pour but affiché «la simplicité, la clarté et la frugalité». Parmi les outils disponibles, nous trouvons “dwm” qui est un gestionnaire de fenêtre en mode “tile”. A la différence d’un gestionnaire de bureau (un environnement graphique auquel vous être probablement habitué, Gnome, KDE), il n’y a pas de bureau ici, pas d’icône superflues, pas de gaspillage d’espace d’écran. Le but étant juste de gérer des fenêtres et de pouvoir faire tout cela au clavier. Bien entendu, la souris est présente et est utilisable, mais elle n’est pas indispensable. Vous en aurez besoin pour, par exemple, surfer sur Internet dans votre navigateur, mais pour ce qui est de la gestion de fenêtre, vous pouvez l’oublier. Cela aura deux principaux avantages, gagner du temps et éviter un peu les TMS dues aux fréquents aller-retours entre le clavier et la souris. Vous pouvez retrouver dwm sur le site officiel.">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-02-26T09:00:00+01:00">
+    <meta property="article:modified_time" content="2026-02-26T09:00:00+01:00">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité">
+  <meta name="twitter:description" content="Introduction Le projet “suckless” propose beaucoup d’outils, avec pour but affiché «la simplicité, la clarté et la frugalité». Parmi les outils disponibles, nous trouvons “dwm” qui est un gestionnaire de fenêtre en mode “tile”. A la différence d’un gestionnaire de bureau (un environnement graphique auquel vous être probablement habitué, Gnome, KDE), il n’y a pas de bureau ici, pas d’icône superflues, pas de gaspillage d’espace d’écran. Le but étant juste de gérer des fenêtres et de pouvoir faire tout cela au clavier. Bien entendu, la souris est présente et est utilisable, mais elle n’est pas indispensable. Vous en aurez besoin pour, par exemple, surfer sur Internet dans votre navigateur, mais pour ce qui est de la gestion de fenêtre, vous pouvez l’oublier. Cela aura deux principaux avantages, gagner du temps et éviter un peu les TMS dues aux fréquents aller-retours entre le clavier et la souris. Vous pouvez retrouver dwm sur le site officiel.">
+
+  <link rel="canonical" href="https://gduale.com/posts/dwm/" />
+</head>
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
+    <a
+      class="-translate-y-[1px] text-2xl font-medium"
+      href="https://gduale.com/"
+      >gduale&#39;s blog</a
+    >
+    <div
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]"
+      role="button"
+      aria-label="Dark"
+    ></div>
+  </div>
+
+  <div
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
+    role="button"
+    aria-label="Menu"
+  ></div>
+
+  <script>
+    
+    const htmlClass = document.documentElement.classList;
+    setTimeout(() => {
+      htmlClass.remove('not-ready');
+    }, 10);
+
+    
+    const btnMenu = document.querySelector('.btn-menu');
+    btnMenu.addEventListener('click', () => {
+      htmlClass.toggle('open');
+    });
+
+    
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    const lightBg = '#fff'.replace(/"/g, '');
+    const setDark = (isDark) => {
+      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      htmlClass[isDark ? 'add' : 'remove']('dark');
+      localStorage.setItem('dark', isDark);
+    };
+
+    
+    const darkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+    if (htmlClass.contains('dark')) {
+      setDark(true);
+    } else {
+      const darkVal = localStorage.getItem('dark');
+      setDark(darkVal ? darkVal === 'true' : darkScheme.matches);
+    }
+
+    
+    darkScheme.addEventListener('change', (event) => {
+      setDark(event.matches);
+    });
+
+    
+    const btnDark = document.querySelector('.btn-dark');
+    btnDark.addEventListener('click', () => {
+      setDark(localStorage.getItem('dark') !== 'true');
+    });
+  </script>
+
+  <div
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
+    >
+      <a
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        style="--url: url(./twitter.svg)"
+        href="https://twitter.com/gduale_"
+        target="_blank"
+        rel="me"
+      >twitter</a>
+      <a
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        style="--url: url(./github.svg)"
+        href="https://github.com/gduale"
+        target="_blank"
+        rel="me"
+      >github</a>
+      <a
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        style="--url: url(./linkedin.svg)"
+        href="https://linkedin.com/in/guillaume-dual%C3%A9-9b6822a/"
+        target="_blank"
+        rel="me"
+      >linkedin</a>
+      <a
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        style="--url: url(./rss.svg)"
+        href="https://gduale.com/index.xml"
+        target="_blank"
+        rel="alternate"
+      >rss</a>
+    </nav>
+  </div>
+</header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité</h1><div class="text-xs antialiased opacity-60"><time>Feb 26, 2026</time></div></header>
+
+  <section><h1 id="introduction">Introduction</h1>
+<p>Le projet &ldquo;<a href="http://suckless.org">suckless</a>&rdquo; propose beaucoup d&rsquo;outils, avec pour but affiché «la simplicité, la clarté et la frugalité».
+Parmi les outils disponibles, nous trouvons &ldquo;dwm&rdquo; qui est un gestionnaire de fenêtre en mode &ldquo;tile&rdquo;. A la différence d&rsquo;un gestionnaire de bureau (un environnement graphique auquel vous être probablement habitué, Gnome, KDE), il n&rsquo;y a pas de bureau ici, pas d&rsquo;icône superflues, pas de gaspillage d&rsquo;espace d&rsquo;écran.
+Le but étant juste de gérer des fenêtres et de pouvoir faire tout cela au clavier.
+Bien entendu, la souris est présente et est utilisable, mais elle n&rsquo;est pas indispensable. Vous en aurez besoin pour, par exemple, surfer sur Internet dans votre navigateur, mais pour ce qui est de la gestion de fenêtre, vous pouvez l&rsquo;oublier. Cela aura deux principaux avantages, gagner du temps et éviter un peu les TMS dues aux fréquents aller-retours entre le clavier et la souris.
+Vous pouvez retrouver dwm sur le <a href="http://dwm.suckless.org">site officiel</a>.</p>
+<h1 id="installation">Installation</h1>
+<p>Pour l&rsquo;installation, il faut passer par la compilation. En effet, dwm se veut simple et léger et ne fait donc pas appel à un fichier de configuration externe, mais contient sa configuration dans un fichier &ldquo;.h&rdquo; utilisé lors de la compilation.
+Cependant, pas de panique, la compilation est simple, une fois les dépendances installées, il suffit d&rsquo;un &ldquo;make install&rdquo; et le tour est joué.</p>
+<p>Voici comment installer dwm sous Debian :
+Installer les dépendances pour la compilation :</p>
+<pre tabindex="0"><code>sudo apt install make gcc libx11-dev libxft-dev libxinerama-dev -y
+</code></pre><p>Récupération des sources sur le repository git officiel, compilation et installation :</p>
+<pre tabindex="0"><code>git clone https://git.suckless.org/dwm
+cd dwm
+sudo make clean install
+</code></pre><p>A partir de ce moment là, dwm est installé sur votre système dans le répertoire /usr/local/bin/
+Vous pouvez donc le lancer pour le tester. Par contre, encore deux petites choses :</p>
+<ul>
+<li>Comment le lancer ?</li>
+<li>Vous n&rsquo;avez fait à ce stade aucune configuration, donc tous les paramètres sont par défaut.</li>
+</ul>
+<p>Pour répondre à la première question, sous Debian par défaut c&rsquo;est &ldquo;lightdm&rdquo; qui sert de login manager.
+Lorsque vous êtes sur l&rsquo;interface de login, vous pouvez cliquer sur la petite icône, en haut à droite et sélectionner le gestionnaire de fenêtre ou de bureau de votre choix.
+Comme dwm a été installé par compilation, il n’apparaît pas dans la liste, mais vous pouvez choisir ceci &ldquo;default Xsession&rdquo;
+Cela lancera les instructions présentes dans votre fichier <strong>~/.xsession</strong></p>
+<p>Et c&rsquo;est dans ce fichier que nous allons écrire les commandes que nous voulons lancer.
+Voici un exemple de son contenu :</p>
+<pre tabindex="0"><code>exec dwm
+</code></pre><blockquote>
+<p>On ne peut faire plus simple !</p>
+</blockquote>
+<p>En effet, c&rsquo;est simple mais par conséquent, cela ne fait pas grand chose à par lancer dwm. Mais c&rsquo;est déjà bien pour le moment et nous allons pouvoir tester un peu la bête !</p>
+<p>Vous arrivez alors sur un espace de travail qui affiche le fond d&rsquo;écran que vous aviez dans votre login manager lightdm et une barre en haut de l&rsquo;écran affichant les numéros de 1 à 9.
+Ces numéros, représentent des &ldquo;bureaux virtuels&rdquo;, ce sont des espaces de travail sur lesquels des fenêtres vont être rattachés et donc s&rsquo;afficher à l&rsquo;écran uniquement lorsque vous serez sur l&rsquo;espace en question.
+C&rsquo;est très pratique pour compartimenter son travail et ranger les applications par thème. Cela permet d&rsquo;être efficace et de ne pas passer un temps trop long à chercher ses fenêtres.
+Dans le langage de dwm, ces bureaux virtuels sont appelés des &ldquo;tags&rdquo;, nous utiliserons ce nouveau vocable pour la suite de l&rsquo;article.</p>
+<h1 id="configuration">Configuration</h1>
+<p>Avant de commencer toute configuration, il faut copier dans le dossier des sources de dwm, le fichier modèle de configuration comme ceci :</p>
+<blockquote>
+<p>cp config.def.h config.h</p>
+</blockquote>
+<p>Vous ferez alors vos configurations, dans ce nouveau fichier &ldquo;config.h&rdquo;.</p>
+<h2 id="changer-le-shell-par-défaut">Changer le shell par défaut</h2>
+<p>Lorsque vous ferez la combinaison de touche qui permet de lancer un shell, dwm tentera de lancer &ldquo;st&rdquo;. C&rsquo;est un émulateur de terminal développé par le projet suckless au même titre que dwm. &ldquo;st&rdquo; signifie Simple Terminal.
+Afin de ne pas nous compliquer la tâche pour le moment, nous allons remplacer cet émulateur par celui de votre choix.
+Pour ma part ce sera &ldquo;mate-terminal&rdquo;, mais vous pouvez mettre &ldquo;xterm&rdquo; ou &ldquo;urxvt&rdquo; par exemple.</p>
+<p>Pour configurer cela, il faut modifier le fichier &ldquo;config.h&rdquo; et à la ligne 61 pour &ldquo;termcmd&rdquo;, replacer &ldquo;st&rdquo; par celui de votre choix.</p>
+<p>Exemple :</p>
+<blockquote>
+<p>static const char *termcmd[]  = { &ldquo;mate-terminal&rdquo;, NULL };</p>
+</blockquote>
+<p>Pour la prise en compte, une petite compilation s&rsquo;impose :</p>
+<pre tabindex="0"><code>sudo make clean install
+</code></pre><h2 id="changer-de-tag-avec-un-clavier-azerty">Changer de tag avec un clavier azerty</h2>
+<p>Le raccourci clavier pour changer de tag est &ldquo;alt + un chiffre&rdquo;, par exemple &ldquo;alt2&rdquo; pour aller au tag numéro 2.
+Cependant, dwm est prévu pour un clavier de type &ldquo;qwerty&rdquo; et donc cette combinaison de touche n&rsquo;a aucun effet si l&rsquo;on ne change pas la configuration par défaut.</p>
+<p>Voici la configuration à mettre dans votre fichier &ldquo;config.h&rdquo; à la place des lignes existantes.
+Dans la version 6.3 de dwm, cela se situe à la ligne 88.</p>
+<pre tabindex="0"><code>	TAGKEYS(                        0x26,                      0)
+	TAGKEYS(                        0xe9,                      1)
+	TAGKEYS(                        0x22,                      2)
+	TAGKEYS(                        0x27,                      3)
+	TAGKEYS(                        0x28,                      4)
+	TAGKEYS(                        0x2d,                      5)
+	TAGKEYS(                        0xe8,                      6)
+	TAGKEYS(                        0x5f,                      7)
+	TAGKEYS(                        0xe7,                      8)
+</code></pre><p>En fait les lignes &ldquo;TAGKEYS&rdquo; sont déjà présentes, ce sont juste les valeurs qui changent afin de correspondre à un clavier &ldquo;azerty&rdquo;.
+Si vous avez bien suivi, afin de prendre en compte vos nouveaux paramètres, il faut donc recompiler dwm.</p>
+<p>Rappel : <em>sudo make clean install</em></p>
+<p>Il suffit ensuite de quitter dwm (alt+shift+q) et de vous authentifier à nouveau.</p>
+<h2 id="la-barre-de-statut">La barre de statut</h2>
+<p>Par défaut, dwm affichera sa version tout en haut à droite de l&rsquo;écran, cet emplacement est la barre de statut.
+Évidemment vous pouvez mettre ce que vous voulez dans cette barre et sa configuration est simple !
+Cette fois ci, il n&rsquo;y aura pas besoin de recompiler dwm pour afficher des informations, car le texte affiché est la propriété WM_NAME de la fenêtre principale de X.org.
+Renseigner cette valeur peut-être fait par une simple ligne de commande :</p>
+<pre tabindex="0"><code>xsetroot -name &#34;Démonstration de la barre de statut :)&#34;
+</code></pre><p>Si vous êtes dans un shell dans dwm et que vous saisissez cette ligne de commande, vous verrez les modifications se faire immédiatement.
+Évidemment, vous n&rsquo;allez pas taper cette ligne de commande à chaque fois que vous aller lancer dwm pour avoir un texte personnalisé dans la barre de statut.
+Maintenant regardons comment avoir l&rsquo;heure dans cette barre d&rsquo;information.
+Il est possible d&rsquo;exécuter une commande à la place du texte pour l&rsquo;option &ldquo;-name&rdquo; de xsetroot.
+Cela se fait avec les &ldquo;backquotes&rdquo;.
+Voici donc la ligne de commande à exécuter pour mettre l&rsquo;heure dans la barre de statut :</p>
+<pre tabindex="0"><code>xsetroot -name `date`
+</code></pre><p>Cependant, si vous attendez un moment, vous verrez que l&rsquo;heure ne change pas. Et c&rsquo;est dommage pour une information comme l&rsquo;heure ;)
+La solution consiste à exécuter cette commande toutes les une seconde dans le boucle.
+Voici le code :</p>
+<pre tabindex="0"><code>while xsetroot -name &#34;`date`&#34;
+do
+  sleep 1
+done
+</code></pre><p>Mais avec ce bout de code, vous serrez obligé de le faire à chaque lancement de dwm.</p>
+<h3 id="avoir-cette-barre-de-statut-automatiquement">Avoir cette barre de statut automatiquement</h3>
+<p>Pour avoir cette barre de statut automatiquement au démarrage de dwm, il faut renseigner dans le fichier <strong>~/.xsession</strong> avant la ligne &ldquo;exec dwm&rdquo; ceci :</p>
+<pre tabindex="0"><code>while xsetroot -name &#34;`date`&#34;
+do
+  sleep 1
+done &amp;
+</code></pre><p>Notez bien le &ldquo;&amp;&rdquo; à la fin de la ligne &ldquo;done&rdquo;. C&rsquo;est important, car sans cela, dwm ne se lancera jamais étant donné que votre fichier ~/.xsession est lu séquentiellement.
+C&rsquo;est la commande &ldquo;exec dwm&rdquo; qui doit terminer ce fichier.</p>
+<h2 id="le-systray">Le systray</h2>
+<p>Vous avez sans doute remarqué qu&rsquo;il n&rsquo;y a pas de zone &ldquo;systray&rdquo; (zone de notification) dans la barre de dwm. Comment donc avoir son network manager ou l&rsquo;icône de la gestion du volume ?
+Il faut deux choses : avoir la prise en charge de la &ldquo;zone de notification&rdquo; et avoir également lancé les applications que l&rsquo;on souhaite y afficher.
+Cependant, dwm n&rsquo;est pas prévu par défaut pour avoir un systray. Mais rassurez-vous, un patch existe !</p>
+<p>Sur le site officiel, un grand nombre de <a href="https://dwm.suckless.org/patches/">patchs</a> pour dwm sont disponibles.
+Parmi eux, se trouve le patch &ldquo;systray&rdquo;, qui permet d&rsquo;avoir une zone de notification dans la barre en haut à droite pour les icônes de type systray.</p>
+<p>Voici comment appliquer le patch, placez vous dans le dossier des sources de dwm, puis :</p>
+<pre tabindex="0"><code>wget https://dwm.suckless.org/patches/systray/dwm-systray-20200914-61bb8b2.diff
+patch -p1 &lt; dwm-systray-20200914-61bb8b2.diff
+sudo make clean install
+</code></pre><p>Il suffit de relancer dwm pour profiter de ces belles icônes :)</p>
+<p>Évidemment il faut que les logiciels concernés soient lancés pour que leurs icônes s&rsquo;affichent dans le systray, c&rsquo;est logique. Pour ce faire, il suffit d&rsquo;indiquer dans votre fichier ~/.xsession ce que vous voulez lancer suivi du caractère &ldquo;&amp;&rdquo; le tout, avant la ligne &ldquo;exec dwm&rdquo;.
+Par exemple, pour lancer l&rsquo;icône systray du gestionnaire bluetooth, il suffit d&rsquo;écrire cela :</p>
+<pre tabindex="0"><code>blueman-tray &amp;
+</code></pre><h1 id="utilisation-de-dwm">Utilisation de dwm</h1>
+<p>Maintenant que tout est bien installé et configuré passons au plus important, l&rsquo;utilisation du gestionnaire de fenêtre !
+Vous êtes donc sur un écran &ldquo;vide&rdquo; avec une barre en haut de l&rsquo;écran, affichant les tags existants et la barre de statut. Éventuellement, vos icônes dans le systray.</p>
+<p>Pour ouvrir un terminal, utilisez la combinaison de touche &ldquo;Alt + Shift + Entrée&rdquo;.</p>
+<p>Par défaut, dwm fonctionne en mode &ldquo;tile&rdquo;. Si vous avez seulement une fenêtre ouverte, elle occupera tout l&rsquo;écran disponible.
+Si vous en lancez une seconde (Alt + Shift + Entrée, pour un second terminal), l&rsquo;écran se retrouvera divisé en deux de manière verticale mais vos fenêtres resterons optimisées pour occuper tout l&rsquo;espace écran disponible.
+Si vous ouvrez un troisième terminal, les deux premiers seront empilés (stackés) dans la partie de droite. Et ainsi de suite.
+La partie de gauche s’appelle la zone &ldquo;master&rdquo; et contient une seule fenêtre, c&rsquo;est sensé être votre fenêtre principale, étant donnée que c&rsquo;est elle qui aura le plus d&rsquo;espace d&rsquo;écran alloué.</p>
+<p>Voici un petit schéma expliquant cela :</p>
+<p><img src="/dwm-disposition.png" alt="Schéma de la dispositoin de dwm" title="Schéma de la dispositoin de dwm"></p>
+<p>Si vous voulez inverser une fenêtre de la stack avec celle de la zone master afin que cette dernière devienne master, il suffit d&rsquo;avoir le focus sur la fenêtre en question et d&rsquo;appuyer sur &ldquo;Alt + Entrer&rdquo;.</p>
+<p>Vous avez donc maintenant trop de fenêtre, mais comment les fermer ?
+Si c&rsquo;est un terminal, vous pouvez simplement taper &ldquo;exit&rdquo; ou effectuer un Ctrl + d, pour en sortir, la fenêtre se fermera.
+Si par exemple, depuis un xterm vous avez lancé xclock, il nous faut une combinaison de touche pour la fermer. C&rsquo;est Alt + Shift + c (comme close)</p>
+<p>Pour finir l&rsquo;introduction, voyons comment changer de &ldquo;tag&rdquo; ? Vous vous souvenez ce sont les &ldquo;bureaux virtuels&rdquo;. Normalement, tous les tests que vous venez de faire sont sur le tag 1, et les autres tags sont encore vide de fenêtre. Si vous voulez changer de tag pour ouvrir une autre fenêtre dans le tag 2 par exemple, il suffit de faire la combinaison de touche &ldquo;Alt + 2&rdquo;. Aussi simple que cela.
+Et bien évidemment pour revenir au tag 1, &ldquo;Alt + 1&rdquo;.
+Lorsque vous êtes dans le tag 3 par exemple, si vous lancez un shell ou un logiciel (firefox), il sera visible uniquement dans ce tag.</p>
+<h2 id="changer-le-focus-entre-les-fenêtres">Changer le focus entre les fenêtres</h2>
+<p>Pour basculer entre les fenêtres utilisez la combinaison de touche Alt + j ou Alt + k.
+Alt + j fait tourner le focus dans le sens horaire tandis que &ldquo;Alt + k&rdquo; fait l&rsquo;inverse.
+Bien sur, vous pouvez basculer entre les fenêtres en déplaçant la souris dessus. Lorsque la souris passe sur une fenêtre celle-ci prend automatiquement le focus, vous n&rsquo;avez pas besoin de cliquer dedans.
+C&rsquo;est pratique, une chose de moins à faire ! Vous voyez le concept là ? Ce gestionnaire de fenêtre est fait pour vous simplifier la vie.</p>
+<p>OK c&rsquo;est bien ça, mais est-ce qu&rsquo;il y a d&rsquo;autres façons de gérer les fenêtres ? La réponse est oui !
+Dwm a trois algorithmes de gestion de fenêtres: tile, float et monocle. Tile est le mode que vous utilisez depuis le début de vos essais (normalement ;)), float permet d&rsquo;avoir des fenêtres flottantes, comme sous Windows, MacOS, KDE ou Gnome et monocle met la fenêtre en plein écran et &ldquo;cache&rdquo; les autres.</p>
+<p>Ce qui est pratique, c&rsquo;est que rien n&rsquo;est figé et il est possible de basculer entre ces modes avec la combinaison de touches Alt + Espace. Et là on sent toute la puissance de dwm !
+Petite note : on ne bascule pas en &ldquo;monocle&rdquo;, mais ont fait passer la fenêtre qui a le focus en monocle via la combinaison de touche &ldquo;Alt + m&rdquo;.
+Ensuite, pour revenir à la précédente disposition, admettons &ldquo;tile&rdquo;, il suffit de faire &ldquo;Alt + t&rdquo;, si c&rsquo;était le mode float, alors c&rsquo;est &ldquo;Alt + f&rdquo;.
+Pour information, une fenêtre toute seule, en mode &ldquo;tile&rdquo;, équivaut, en taille, à une fenêtre en mode &ldquo;monocle&rdquo;.</p>
+<p>Pour savoir dans quel type d&rsquo;algorithme dwm se trouve à un instant T, il faut regarder ce qui s&rsquo;affiche juste à droite du dernier tag (9).</p>
+<p>Pour le mode tile, le signe est <strong>[]=</strong></p>
+<p>Pour le mode float, le signe est <strong>&gt;&lt;&gt;</strong></p>
+<p>Pour le mode monocle, le signe est <strong>[M]</strong></p>
+<h2 id="le-mode-tile">Le mode tile</h2>
+<p>Si vous voulez changer la taille de la fenêtre master, il suffit de faire au clavier : Alt + h ou Alt + l, pour respectivement réduire ou augmenter sa taille.
+Bien évidemment cela fonctionne uniquement si vous avez au moins deux fenêtres à l&rsquo;écran. En effet, si vous avez une seule fenêtre, la taille ne changera pas, le but de dwm étant d&rsquo;occuper tout l&rsquo;espace possible.</p>
+<h2 id="le-mode-float">Le mode float</h2>
+<p>Si vous changez de mode (Alt + f) pour basculer en mode float (&gt;&lt;&gt;) puis que vous lancez une application, la fenêtre aura alors sa taille normale et pourra être déplacée et redimensionnée.
+Pour déplacer la fenêtre, il faut maintenir la touche &ldquo;Alt&rdquo; enfoncée, puis tenir le clic gauche enfoncé pendant que vous déplacez votre souris.
+Pour redimensionner la fenêtre, il faut faire la même chose mais avec le clic droit de la souris.
+Le mode float peut-être utilisé, par exemple, pour l&rsquo;application Gimp qui fonctionne par défaut avec trois fenêtres distinctes.</p>
+<h2 id="le-mode-monocle">Le mode monocle</h2>
+<p>Une fois que vous êtes en mode monocle (Alt + m), ce n&rsquo;est pas bien compliqué : toutes les fenêtres utilisent tout l&rsquo;espace de l&rsquo;écran. Donc si vous avez 3 fenêtres, vous en verrez une seule, et pour changer de fenêtre, faites simplement &ldquo;Alt + k&rdquo;.</p>
+<h2 id="déplacer-une-fenêtre-sur-un-autre-tag">Déplacer une fenêtre sur un autre tag</h2>
+<p>Si par erreur vous avez lancé une fenêtre sur le tag 1 mais que finalement vous voulez l&rsquo;avoir sur le tag 3, rien de plus simple !
+Lorsque vous avez le focus sur la fenêtre désirée, appuyez alors sur : &ldquo;Alt + Shift + 3&rdquo;. Cela déplacera la fenêtre sur le tag 3.
+Ensuite, rendez-vous au tag 3 avec: &ldquo;alt + 3&rdquo;</p>
+<h2 id="lancement-dapplications-graphiques">Lancement d&rsquo;applications graphiques</h2>
+<p>Si vous avez lancé firefox vous avez sûrement dû le faire depuis un terminal déjà ouvert. Cela fonctionne mais n&rsquo;est pas très pratique.
+Un petit menu disponible avec le raccourci &ldquo;Alt + p&rdquo; permet de lancer des applications.
+C&rsquo;est un autre outil du projet suckless, il se nomme <a href="https://tools.suckless.org/dmenu/">&ldquo;dmenu&rdquo;</a>.
+Pour l&rsquo;installer sous Debian faites ceci :</p>
+<pre tabindex="0"><code>sudo apt install suckless-tools
+</code></pre><p>Lorsque vous appuyez sur &ldquo;Alt + p&rdquo;, dans ce menu qui s&rsquo;affiche sur le haut de votre écran, vous pouvez taper le début d&rsquo;un nom de logiciel, par exemple &ldquo;fire&rdquo; pour firefox et automatiquement dmenu vous proposera des choix, dont firefox.
+Vous pouvez vous déplacer dans ces choix via les flèches gauche et droite de votre clavier, et valider votre choix par la touche entré tout simplement. Sobre et efficace !</p>
+<h1 id="remplacer-la-touche-alt">Remplacer la touche &ldquo;Alt&rdquo;</h1>
+<p>Depuis le début, tous les raccourcis clavier utilisent la touche &ldquo;Alt&rdquo;. Mais si vous préférez mettre la touche &ldquo;Logo&rdquo; de votre clavier, celle situé entre &ldquo;Ctrl&rdquo; et &ldquo;Alt&rdquo;, celle où est souvent imprimé le logo Windows, il faut alors dans votre fichier config.h modifier ceci à la ligne 53:</p>
+<pre tabindex="0"><code>#define MODKEY Mod1Mask
+</code></pre><p>Remplacez Mod1Mask par Mod4Mask.</p>
+<p>La touche &ldquo;Alt&rdquo; équivaut à Mod1Mask.
+La touche &ldquo;Logo&rdquo; équivaut à Mod4Mask.</p>
+<h1 id="petit-résumé-des-raccourcis-clavier">Petit résumé des raccourcis clavier</h1>
+<p>Nous avons vu au cours de l&rsquo;article comment utiliser dwm et ses raccourcis clavier. En voici un condensé qui vous sera utile pour les premiers jours.
+Ensuite, avec la pratique vous les connaîtrez tous par cœur !</p>
+<p>Ouvrir un shell : <strong>alt + shift + entrer</strong></p>
+<p>Fermer une fenêtre : <strong>alt + shit + c</strong></p>
+<p>Basculer à la fenêtre suivante : <strong>alt + k</strong></p>
+<p>Basculer à la fenêtre précédente : <strong>alt + j</strong></p>
+<p>Changer la taille d&rsquo;une fenêtre : <strong>alt + h</strong> ou <strong>alt + l</strong></p>
+<p>Changer de mode de fenêtrage :</p>
+<ul>
+<li>alt + t = tile</li>
+<li>alt + m = monocle</li>
+<li>alt + f = float</li>
+<li>vous pouvez aussi utiliser &ldquo;alt + espace&rdquo; qui va boucler sur les modes de fenêtrage disponibles.</li>
+</ul>
+<p>Cacher la barre supérieure de statut : <strong>alt + b</strong></p>
+<p>Mettre une fenêtre de la stack à la place de celle de master : <strong>alt + entrer</strong> (la fenêtre qui était sur master par sur le haut de la stack)</p>
+<p>Ouvrir dmenu pour lancer une application graphique : <strong>alt + p</strong></p>
+<p>Quitter dwm : <strong>alt + shift + q</strong></p>
+<h1 id="conclusion">Conclusion</h1>
+<p>Dwm se veut simple, efficace et léger. L&rsquo;essayer, c&rsquo;est l&rsquo;adopter !
+Passé la courbe d&rsquo;apprentissage de quelques heures, dwm vous fera gagner en efficacité.
+Au fait, le binaire compilé sur x86_64 fait 74Ko. Enjoy !</p>
+</section>
+
+  </article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
+>
+  <div class="mr-auto">&copy;2026<a class="link" href="https://gduale.com/">gduale&#39;s blog</a></div>
+  <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
+    >powered by hugo️️</a
+  >️
+  <a
+    class="link"
+    href="https://github.com/nanxiaobei/hugo-paper"
+    rel="noopener"
+    target="_blank"
+    >hugo-paper</a
+  >
+</footer>
+</body>
+</html>
