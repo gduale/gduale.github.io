@@ -6,8 +6,15 @@
     <description>Recent content on gduale&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Feb 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gduale.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My Startups</title>
+      <link>https://gduale.com/startups/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gduale.com/startups/</guid>
+      <description>&lt;p&gt;This page is a record of my entrepreneurial journey: the startups I&amp;rsquo;ve tried to build, whether they succeeded, failed, or are still in progress.&lt;/p&gt;&#xA;&lt;p&gt;I want to share the ideas behind these projects, what happened along the way, and what I learned from each of them.&lt;/p&gt;&#xA;&lt;h2 id=&#34;projects&#34;&gt;Projects&lt;/h2&gt;&#xA;&lt;h3 id=&#34;prompt-manager&#34;&gt;Prompt Manager&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Founded:&lt;/strong&gt; March 2025.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Concept:&lt;/strong&gt; A tool to save frequently used prompts, organize them by tags, and retrieve and copy them with a single click.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité</title>
       <link>https://gduale.com/posts/dwm/</link>
