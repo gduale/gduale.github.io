@@ -200,9 +200,10 @@ Once I could log in over SSH, I still had to configure the host: turn off passwo
 <p>Once I could log in over SSH, I still had to configure the host: turn off password logins, set up a basic PF firewall, and install a few tools. Rather than do it all by hand again for the next lab, I put those steps into an Ansible playbook: <a href="https://github.com/gduale/openbsd-ansible">openbsd-ansible</a>.</p>
 <h2 id="the-first-hurdle-python-isnt-installed-yet">The first hurdle: Python isn&rsquo;t installed yet</h2>
 <p>Most Ansible modules need Python on the target machine. A fresh OpenBSD install doesn&rsquo;t have it, so the playbook starts with Ansible&rsquo;s <strong>raw</strong> module. It runs a command over SSH without needing Python on the host. Once Python 3 is installed, the usual Ansible modules can take over.</p>
-<h2 id="hardening-ssh-without-locking-myself-out">Hardening SSH without locking myself out</h2>
+<h2 id="some-details-of-the-playbook">Some details of the playbook</h2>
+<h3 id="hardening-ssh-without-locking-myself-out">Hardening SSH without locking myself out</h3>
 <p>The playbook checks that the target user&rsquo;s <strong>authorized_keys</strong> file exists and isn&rsquo;t empty. It then disables password authentication and direct root login over SSH. Before reloading SSH, it checks the new configuration with <strong>sshd -t</strong>.</p>
-<h2 id="a-basic-pf-firewall">A basic PF firewall</h2>
+<h3 id="a-basic-pf-firewall">A basic PF firewall</h3>
 <p>The playbook replaces <strong>/etc/pf.conf</strong>. By default, TCP port 22 is the only inbound TCP port it allows. It also permits selected ICMP and ICMPv6 traffic. The allowed ports are configurable, and the playbook checks the rules with <strong>pfctl -nf</strong> before loading them.</p>
 <p>This is meant as a starting point for a fresh host. If you already have PF rules you rely on, review the replacement before running the playbook.</p>
 <h2 id="do-you-want-to-try-it-on-a-fresh-host">Do you want to try it on a fresh host?</h2>
@@ -210,7 +211,7 @@ Once I could log in over SSH, I still had to configure the host: turn off passwo
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sh" data-lang="sh"><span style="display:flex;"><span>cp inventory.ini.example inventory.ini
 </span></span></code></pre></div><p>Set the server address, your SSH username, and the path to your private key in <strong>inventory.ini</strong>. With Ansible installed on your local machine, run:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sh" data-lang="sh"><span style="display:flex;"><span>ansible-playbook -i inventory.ini openbsd.yml -K -e target_user<span style="color:#f92672">=</span>my_user
-</span></span></code></pre></div><p>The playbook doesn&rsquo;t create any VMs. It gets the host ready to run them. Next time I spin up an OpenBSD server to experiment with, I can spend less time setting up SSH and secure the server.</p>
+</span></span></code></pre></div><p>Next time I spin up an OpenBSD server to experiment with, I can spend less time setting up SSH and secure the server!</p>
 </section>
 
   </article></main><footer
