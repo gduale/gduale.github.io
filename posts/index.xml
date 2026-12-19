@@ -6,8 +6,15 @@
     <description>Recent content in Posts on gduale&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Feb 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://gduale.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Setting up an OpenBSD server with Ansible</title>
+      <link>https://gduale.com/posts/openbsd-with-ansible/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://gduale.com/posts/openbsd-with-ansible/</guid>
+      <description>&lt;p&gt;A while back, I wrote about &lt;a href=&#34;https://gduale.com/posts/openbsd-on-a-scaleway-vm/&#34;&gt;installing OpenBSD in a Scaleway VM&lt;/a&gt;. This time I did it the other way around: I installed OpenBSD on a bare-metal Scaleway server so I could run my own VMs with &lt;a href=&#34;https://man.openbsd.org/vmd&#34;&gt;vmd&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Once I could log in over SSH, I still had to configure the host: turn off password logins, set up a basic PF firewall, and install a few tools. Rather than do it all by hand again for the next lab, I put those steps into an Ansible playbook: &lt;a href=&#34;https://github.com/gduale/openbsd-ansible&#34;&gt;openbsd-ansible&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>dwm le gestionnaire de fenêtre minimaliste concentré sur l&#39;efficacité</title>
       <link>https://gduale.com/posts/dwm/</link>
