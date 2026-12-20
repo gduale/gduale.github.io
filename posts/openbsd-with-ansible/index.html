@@ -26,7 +26,15 @@
   <meta name="theme-color" />
 
   <meta name="description" content="A while back, I wrote about installing OpenBSD in a Scaleway VM. This time I did it the other way around: I installed OpenBSD on a bare-metal Scaleway server so I could run my own VMs with vmd.
-Once I could log in over SSH, I still had to configure the host: turn off password logins, set up a basic PF firewall, and install a few tools. Rather than do it all by hand again for the next lab, I put those steps into an Ansible playbook: openbsd-ansible." />
+For reference, the server I rented was a Dell PowerEdge R220 with:
+CPU:
+# sysctl hw.model
+hw.model=Intel(R) Xeon(R) CPU E3-1231 v3 @ 3.40GHz
+
+RAM: 
+# sysctl -n hw.physmem | awk &#39;{printf &#34;%.2f GiB\n&#34;, $1/1024/1024/1024}&#39;
+31.82 GiB
+I used iDRAC to install OpenBSD. Pretty standard sysadmin stuff, so I&rsquo;ll skip the details." />
   <meta name="author" content="Guillaume Dualé" /><link rel="preload stylesheet" as="style" href="https://gduale.com/main.min.css" />
 
   
@@ -84,7 +92,7 @@ Once I could log in over SSH, I still had to configure the host: turn off passwo
   <meta itemprop="description" content="Bootstrapping Python, hardening SSH, and setting up a basic PF firewall on a fresh OpenBSD host.">
   <meta itemprop="datePublished" content="2026-12-19T00:00:00+00:00">
   <meta itemprop="dateModified" content="2026-12-19T00:00:00+00:00">
-  <meta itemprop="wordCount" content="337"><meta property="og:url" content="https://gduale.com/posts/openbsd-with-ansible/">
+  <meta itemprop="wordCount" content="388"><meta property="og:url" content="https://gduale.com/posts/openbsd-with-ansible/">
   <meta property="og:site_name" content="gduale&#39;s blog">
   <meta property="og:title" content="Setting up an OpenBSD server with Ansible">
   <meta property="og:description" content="Bootstrapping Python, hardening SSH, and setting up a basic PF firewall on a fresh OpenBSD host.">
@@ -216,6 +224,15 @@ Once I could log in over SSH, I still had to configure the host: turn off passwo
     <h1 class="my-0! pb-2.5">Setting up an OpenBSD server with Ansible</h1><div class="text-xs antialiased opacity-60"><time>Dec 19, 2026</time></div></header>
 
   <section><p>A while back, I wrote about <a href="https://gduale.com/posts/openbsd-on-a-scaleway-vm/">installing OpenBSD in a Scaleway VM</a>. This time I did it the other way around: I installed OpenBSD on a bare-metal Scaleway server so I could run my own VMs with <a href="https://man.openbsd.org/vmd">vmd</a>.</p>
+<p>For reference, the server I rented was a Dell PowerEdge R220 with:</p>
+<pre tabindex="0"><code>CPU:
+# sysctl hw.model
+hw.model=Intel(R) Xeon(R) CPU E3-1231 v3 @ 3.40GHz
+
+RAM: 
+# sysctl -n hw.physmem | awk &#39;{printf &#34;%.2f GiB\n&#34;, $1/1024/1024/1024}&#39;
+31.82 GiB
+</code></pre><p>I used iDRAC to install OpenBSD. Pretty standard sysadmin stuff, so I&rsquo;ll skip the details.</p>
 <p>Once I could log in over SSH, I still had to configure the host: turn off password logins, set up a basic PF firewall, and install a few tools. Rather than do it all by hand again for the next lab, I put those steps into an Ansible playbook: <a href="https://github.com/gduale/openbsd-ansible">openbsd-ansible</a>.</p>
 <h2 id="the-first-hurdle-python-isnt-installed-yet">The first hurdle: Python isn&rsquo;t installed yet</h2>
 <p>Most Ansible modules need Python on the target machine. A fresh OpenBSD install doesn&rsquo;t have it, so the playbook starts with Ansible&rsquo;s <strong>raw</strong> module. It runs a command over SSH without needing Python on the host. Once Python 3 is installed, the usual Ansible modules can take over.</p>
